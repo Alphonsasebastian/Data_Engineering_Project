@@ -1,0 +1,20 @@
+{
+    "seed": 42,
+    "row_counts": {
+        "customers": 50500,
+        "products": 1000,
+        "stores": 25,
+        "orders": 400000,
+        "sales_details": 1005000
+    },
+    "injected_issues": {
+        "duplicate_customers": 500,
+        "messy_city_values": 1010,
+        "missing_customer_ids": 2000,
+        "invalid_store_references": 1200,
+        "bad_dates": 1200,
+        "invalid_quantities": 2000,
+        "duplicate_transactions": 5000,
+        "bad_product_prices": 5
+    }
+}
