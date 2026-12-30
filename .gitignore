@@ -20,3 +20,22 @@ data/bronze/*.parquet
 data/silver/*.csv
 data/silver/*.parquet
 data/quarantine/*.csv
+# Keep example configuration, but exclude real secrets
+!.env.example
+
+# Power BI and large model files
+*.pbix
+*.pkl
+
+# Incremental generated data
+data/incremental_source/
+# Power BI temporary files
+**/.pbi/
+**/LocalSettings.json
+*.abf
+
+# Generated data folders
+data/quality_reports/
+data/quarantine/
+data/bronze/
+data/silver/
